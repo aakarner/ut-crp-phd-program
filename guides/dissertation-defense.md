@@ -1,7 +1,7 @@
 ---
 title: Dissertation Defense
 parent: Step-by-Step Guides
-nav_order: 2
+nav_order: 3
 ---
 
 # Dissertation Defense: Timeline, Forms, and Steps

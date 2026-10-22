@@ -23,7 +23,7 @@ Policies are added here as the GSC works through them. Adopted policies appear a
 
 ## Step-by-step guides
 
-Practical, in-order instructions for students and advisors approaching a milestone, with the forms and deadlines involved: [Step-by-Step Guides](guides/). Guides currently cover the [proposal defense and candidacy](guides/proposal-defense.md) and the [dissertation defense and graduation](guides/dissertation-defense.md); for the comprehensive exam, use the checklist at the end of the [policy](policies/comprehensive-exam/). Like the FAQ, the guides are guidance, not policy.
+Practical, in-order instructions for students and advisors approaching a milestone, with the forms and deadlines involved: [Step-by-Step Guides](guides/). Guides currently cover the [comprehensive exam and reading lists](guides/comprehensive-exam.md), the [proposal defense and candidacy](guides/proposal-defense.md), and the [dissertation defense and graduation](guides/dissertation-defense.md). Like the FAQ, the guides are guidance, not policy.
 
 ## Frequently asked questions
 

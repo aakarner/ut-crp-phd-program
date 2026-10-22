@@ -22,6 +22,8 @@ policies/
   methods-requirements/index.md      Qual/quant requirements and recommended course lists
 guides/
   index.md                       Step-by-step guides landing page (guidance, not policy)
+  comprehensive-exam.md          Comp exam and reading lists (follows the adopted July 2025
+                                 policy; update if the GSC adopts the revision)
   proposal-defense.md            Proposal defense through candidacy
   dissertation-defense.md        Dissertation defense through graduation (update the
                                  OGPS deadline table each semester)

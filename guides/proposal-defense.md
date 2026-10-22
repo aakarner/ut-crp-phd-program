@@ -1,7 +1,7 @@
 ---
 title: Proposal Defense
 parent: Step-by-Step Guides
-nav_order: 1
+nav_order: 2
 ---
 
 # Proposal Defense: Timeline and Steps

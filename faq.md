@@ -74,7 +74,7 @@ It is offered when the incoming cohort is large enough to sustain it. It will be
 
 ## Comprehensive exam
 
-The governing document is the [Comprehensive Exam Policy](policies/comprehensive-exam/). Its "Who Does What" section and the checklist at the end answer most procedural questions. Highlights:
+The governing document is the [Comprehensive Exam Policy](policies/comprehensive-exam/). Its "Who Does What" section and the checklist at the end answer most procedural questions. For the steps in order, including how to build your reading lists, see the [comprehensive exam guide](guides/comprehensive-exam.md). Highlights:
 
 **What is the format?**
 Four written essays over 10 days: Planning Theory, Research Design, Planning Specialization, and Dissertation Topic. Each area offers two or three questions and you answer one. Questions are tied to your approved reading list, and theory and research design questions are written to connect to your specialization. You receive the exam by email from phdcrp@utexas.edu and return the essays electronically, in both Word and PDF, to the PhD Program Coordinator by the deadline.
