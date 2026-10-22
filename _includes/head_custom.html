@@ -1,2 +1,34 @@
 <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
 <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+
+<!-- Site-wide "work in progress" banner. Shown at the top of every page.
+     To remove it once the site is finalized, delete from here to "end banner". -->
+<style>
+  .site-beta-banner {
+    margin: 0 0 1.5rem;
+    padding: 0.75rem 1rem;
+    border-left: 4px solid #e0a800;
+    border-radius: 4px;
+    background: #fff8e1;
+    color: #3d3200;
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+  .site-beta-banner strong { color: #3d3200; }
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var target = document.querySelector("#main-content main") || document.querySelector("main");
+    if (!target || document.querySelector(".site-beta-banner")) return;
+    var banner = document.createElement("div");
+    banner.className = "site-beta-banner";
+    banner.setAttribute("role", "note");
+    banner.innerHTML =
+      "<strong>Beta: this site is a work in progress.</strong> " +
+      "Until it is finalized, the current CRP PhD Handbook remains the governing document. " +
+      "Where this site and the Handbook differ, the Handbook governs. " +
+      "Questions: <a href=\"mailto:phdcrp@utexas.edu\">phdcrp@utexas.edu</a>.";
+    target.insertBefore(banner, target.firstChild);
+  });
+</script>
+<!-- end banner -->

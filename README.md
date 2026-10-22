@@ -37,6 +37,7 @@ faq.md                           Frequently asked questions (guidance, not polic
 - When a draft is adopted, rename the previous adopted file by its date (e.g., `2025-07-adopted.md`), make the draft the new `index.md`, and update the status header and the home page table.
 - The role is always written **PhD Program Coordinator**.
 - The unit's name is **Graduate Program in Community and Regional Planning** when naming it as an institution (headers, bylines, footer). The doctoral track within it is "the PhD program" (descriptive, no "in Community and Regional Planning" tail). Never the bare "Program in Community and Regional Planning."
+- The site is labeled **beta**: the PhD Handbook governs until the site is finalized. The notice appears in three places, and all three should be removed together when the site is finalized: the banner block in `_includes/head_custom.html`, the first sentence of `footer_content` in `_config.yml`, and the opening paragraphs of `index.md`.
 - This repository is public. It holds policy text only: no student records, exam questions, essays, grades, or correspondence.
 
 ## How to edit
