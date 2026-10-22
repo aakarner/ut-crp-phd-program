@@ -21,6 +21,10 @@ Policies are added here as the GSC works through them. Adopted policies appear a
 | [Three-Article Dissertation Policy](policies/three-article-dissertation/) | Adopted May 14, 2024 | Transcribed September 2026 |
 | [Methods Course Requirements](policies/methods-requirements/) (qualitative and quantitative; recommended courses) | Adopted; recommended course lists likely outdated and due for review | Transcribed September 2026 |
 
+## Step-by-step guides
+
+Practical, in-order instructions for students and advisors approaching a milestone, with the forms and deadlines involved: [Step-by-Step Guides](guides/). Guides currently cover the [proposal defense and candidacy](guides/proposal-defense.md) and the [dissertation defense and graduation](guides/dissertation-defense.md); for the comprehensive exam, use the checklist at the end of the [policy](policies/comprehensive-exam/). Like the FAQ, the guides are guidance, not policy.
+
 ## Frequently asked questions
 
 Practical answers to the questions students ask most, organized by milestone, with a table of who to ask for what: [FAQ](faq.md). It is guidance, not policy; where it and a policy differ, the policy governs.

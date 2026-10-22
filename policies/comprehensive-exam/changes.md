@@ -72,7 +72,7 @@ The September 25 revision adjusted the lead times after review: final reading li
 
 **Change.** A student-designed specialization is approved by the CRP-GSC, rather than by the "CRP PhD Committee."
 
-**Why.** No body by that name exists. If a smaller group (the coordinator and advisor, for instance) is intended, the GSC should say so.
+**Why.** No body by that name exists. The GSC confirmed on October 1 that a Special Field is approved by a vote of the CRP-GSC.
 
 ### 7. Unsatisfactory outcomes consolidated (Section 11)
 
@@ -110,11 +110,11 @@ The September 25 revision adjusted the lead times after review: final reading li
 
 ### 12. PhD Program Coordinator review of questions (Sections 2 and 7)
 
-**Change.** After the advisor submits the assembled questions, the PhD Program Coordinator reviews them for clarity and scope and may return them with comments. The advisor revises and resubmits before the exam is sent.
+**Change.** After the advisor submits the assembled questions, the PhD Program Coordinator reviews them for quality control (clarity, scope, fit with the reading lists, and the three-grader minimum) and may return them with comments. The advisor revises and resubmits before the exam is sent. The October 1 revision makes the limits of this review explicit: it is not a second authorship of the questions, and the advisor and committee remain responsible for their substance. It also adds a general rule to Section 2: any dispute under the policy that the advisor and the PhD Program Coordinator cannot resolve between themselves goes to the CRP-GSC, whose decision is final.
 
-**Why.** Reviewers wanted a formal, if seldom used, point of quality control: a place to catch questions that are too thin, unclear, or out of scope before the student sees them. Under the adopted policy the coordinator simply forwarded whatever arrived.
+**Why.** Reviewers wanted a formal, if seldom used, point of quality control: a place to catch questions that are too thin, unclear, or out of scope before the student sees them. Under the adopted policy the coordinator simply forwarded whatever arrived. The GSC discussion raised the possibility of a dispute between an advisor and the coordinator over a question; the revision names the purpose of the review and, rather than writing a dispute rule for this one step, states once that any unresolved disagreement between advisor and coordinator under the policy goes to the GSC, so that neither party can simply override the other.
 
-**Expected outcome.** A light check that will rarely change anything but protects students from a poorly framed exam.
+**Expected outcome.** A light check that will rarely change anything but protects students from a poorly framed exam, with a clear and rarely needed escalation path.
 
 ### 13. Advisor comments on the results letter (Sections 2 and 9)
 
@@ -137,6 +137,34 @@ The September 25 revision adjusted the lead times after review: final reading li
 **Change.** Spatial Analytics is listed as a planning specialization.
 
 **Why.** The CRP-GSC approved this specialization in a recent meeting and it is described in the current handbook, but it had not been added to the specialization lists in the handbook or the exam policy.
+
+### 16. Minimum of three graders per essay (Sections 2 and 9)
+
+**Change.** Every essay must be graded by at least three readers. In most cases these are the advisor, the other CRP-GSC members of the committee, and (for Essays 1 and 2) the core-course instructor. Where an external member reads in place of a CRP-GSC member, the advisor and PhD Program Coordinator make sure the minimum is still met; the coordinator confirms it when reviewing the questions.
+
+**Why.** Three readers is the long-standing practice and avoids a tie between two readers. Neither the adopted policy nor the earlier drafts stated a minimum, and the new flexibility on who reads Essays 3 and 4 (change 11) made it possible, in a small committee, for an essay to have only two readers. The GSC agreed on October 1 to codify the practice.
+
+**Expected outcome.** No essay is decided by two readers; the flexibility clause cannot be used to thin out the committee.
+
+### 17. Academic integrity statement signed by the student (Sections 2 and 8)
+
+**Change.** Before the exam is released, the student signs an academic integrity statement, circulated electronically by the PhD Program Coordinator, affirming that they will not share the questions with anyone and will not use generative AI or large language model tools to produce text they submit as their own. The signed statement is kept with the exam record.
+
+**Why.** Recent exam documents have included this language in their instructions, but the student has never been asked to acknowledge it, and there is no record that they did. Exam questions have circulated among students in the past. Generative AI tools now make it easy to produce plausible essay text, and the exam's purpose—demonstrating the student's own command of the literature—depends on the work being theirs. A signed statement sets the expectation plainly and gives the program a record if a question later arises.
+
+**Expected outcome.** Shared understanding of the rules before the clock starts, and a clear basis for action if they are broken.
+
+### 18. No generative AI in grading (Sections 2 and 9)
+
+**Change.** Readers grade independently and do not use generative AI or large language model tools in any part of grading.
+
+**Why.** The exam asks faculty to judge a student's thinking and writing. Delegating any of that judgment to a model would undermine the exam's purpose, raise confidentiality concerns about student work, and be hard to square with asking students not to use the same tools. The GSC agreed on October 1 that the expectation should be explicit and symmetric.
+
+**Expected outcome.** Grading that reflects the readers' own assessment, and a rule students can see applies to faculty as well.
+
+### 19. Special Field approval confirmed (Section 5)
+
+**Change.** The policy now says a Special Field is designed by the student with the advisor and approved by a vote of the CRP-GSC. See change 6.
 
 ## Changes in form
 

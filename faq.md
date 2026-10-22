@@ -1,6 +1,6 @@
 ---
 title: FAQ
-nav_order: 7
+nav_order: 8
 ---
 
 # Frequently Asked Questions
@@ -95,7 +95,7 @@ One round of revisions is allowed. Send the coordinator a tracked-changes versio
 
 ## Committee, proposal, and candidacy
 
-The governing document is the [Proposal Defense Policy](policies/proposal-defense/). Highlights:
+The governing document is the [Proposal Defense Policy](policies/proposal-defense/). For the steps in order, see the [proposal defense guide](guides/proposal-defense.md). Highlights:
 
 **How soon after comps must I defend my proposal?**
 Within two full semesters (summers don't count). Your committee can't make its final form until after the defense, so use the gap to firm up membership.
@@ -116,10 +116,10 @@ The Office of Graduate and Postdoctoral Studies expects the dissertation within 
 
 ## Dissertation and defense
 
-The governing document is the [Dissertation Defense Policy](policies/dissertation-defense/); for the three-article format, see the [Three-Article Dissertation Policy](policies/three-article-dissertation/). Highlights:
+The governing document is the [Dissertation Defense Policy](policies/dissertation-defense/); for the three-article format, see the [Three-Article Dissertation Policy](policies/three-article-dissertation/). For the steps in order, with current deadlines and the advisor emails, see the [dissertation defense guide](guides/dissertation-defense.md). Highlights:
 
 **Where are the defense requirements and forms?**
-In the [Dissertation Defense Policy](policies/dissertation-defense/), Section 6, which lists every step: registration in a 99W course, room booking, the four-week submission to the committee and coordinator, the two required chair emails, and the Request for Final Oral Examination. Don't confuse it with the proposal defense policy.
+The [dissertation defense guide](guides/dissertation-defense.md) walks through them in order. The governing text is the [Dissertation Defense Policy](policies/dissertation-defense/), Section 6, which lists every step: registration in a 99W course, room booking, the four-week submission to the committee and coordinator, the two required chair emails, and the Request for Final Oral Examination. Don't confuse it with the proposal defense policy.
 
 **Do I use the online system or the PDF for the Request for Final Oral Examination, and why does it list the Graduate Advisor?**
 The Office of Graduate and Postdoctoral Studies' Request for Final Oral Examination form is signed by the Graduate Advisor, not the PhD Program Coordinator; that is how the School of Architecture is set up. Coordinate with the UTSOA Graduate Program Coordinator ([utsoa-gradcoordinator@utexas.edu](mailto:utsoa-gradcoordinator@utexas.edu)) to get the form into DocuSign well ahead of time; committee signatures take a while.

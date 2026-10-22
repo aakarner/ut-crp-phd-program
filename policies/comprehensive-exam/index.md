@@ -15,7 +15,7 @@ The University of Texas at Austin
 | **Status** | Draft for GSC review—not yet adopted |
 | **Supersedes** | Comprehensive Exam Policy, Revised July 2025 |
 | **Prepared by** | Alex Karner, PhD Program Coordinator, September 2026 |
-| **Last revised** | September 25, 2026, incorporating review comments from current and past PhD Program Coordinators |
+| **Last revised** | October 1, 2026, incorporating GSC discussion of October 1 and review comments from current and past PhD Program Coordinators |
 
 ## 1. Purpose
 
@@ -30,7 +30,7 @@ The exam presents two or three questions in each of the four areas; the student 
 
 ## 2. Who Does What
 
-The comprehensive exam involves the student, the student's advisor (who chairs the comprehensive exam committee), the other committee members, the faculty who teach the doctoral core courses, and the PhD Program Coordinator. The division of labor is as follows: **the advisor and committee prepare the exam and grade individual questions; the PhD Program Coordinator administers the exam, synthesizes the final grades, and resolves any inconsistencies.** Keeping administration with someone outside the committee gives every student a consistent process and a disinterested point of contact.
+The comprehensive exam involves the student, the student's advisor (who chairs the comprehensive exam committee), the other committee members, the faculty who teach the doctoral core courses, and the PhD Program Coordinator. The division of labor is as follows: **the advisor and committee prepare the exam and grade individual questions; the PhD Program Coordinator administers the exam, synthesizes the final grades, and resolves any inconsistencies.** Keeping administration with someone outside the committee gives every student a consistent process and a disinterested point of contact. Any dispute arising under this policy that the advisor and the PhD Program Coordinator cannot resolve between themselves is referred to the CRP-GSC, whose decision is final.
 
 ### Student
 
@@ -40,7 +40,8 @@ The comprehensive exam involves the student, the student's advisor (who chairs t
 - Defines the planning specialization and dissertation topic with the advisor and committee (Section 5).
 - Drafts and finalizes the reading lists with the advisor and committee (Section 6).
 - Prepares a one- to two-page summary of the proposed dissertation research and submits it with the final reading lists (Section 6).
-- Writes the essays within the 10-day exam period and submits them to the PhD Program Coordinator.
+- Signs the academic integrity statement before the exam is released (Section 8).
+- Writes the essays within the 10-day exam period, without sharing the questions with anyone and without using generative AI tools to produce text submitted as their own, and submits them to the PhD Program Coordinator.
 - Completes any required revisions within four weeks.
 
 ### Advisor (comprehensive exam committee chair)
@@ -54,8 +55,8 @@ The advisor leads the *preparation* of the exam. Taking on a doctoral advisee me
 - Guides the student's definition of specialization and dissertation topic.
 - Reviews the reading lists, coordinates committee feedback on them, and distributes the final lists and the student's dissertation summary to the committee and the PhD Program Coordinator at least one month before the exam.
 - Solicits questions from all committee members, including external members and the core-course faculty, and drafts questions for all four areas.
-- Assembles the full set of questions (two or three options in each area), refines them with the committee, and submits them to the PhD Program Coordinator at least two weeks before the exam start date. Responds to any comments the coordinator returns (Section 7).
-- Grades all four essays individually and, within four weeks of receiving them, returns grades and comments to the PhD Program Coordinator.
+- Assembles the full set of questions (two or three options in each area), refines them with the committee, and submits them to the PhD Program Coordinator at least two weeks before the exam start date. Responds to any quality-control comments the coordinator returns (Section 7).
+- Grades all four essays individually, without the use of generative AI tools, and, within four weeks of receiving them, returns grades and comments to the PhD Program Coordinator.
 - Reviews the draft results letter prepared by the PhD Program Coordinator and offers comments before it is sent to the student.
 - Convenes, with the PhD Program Coordinator, any meeting needed to reconcile grades or determine revisions (Sections 10–11).
 
@@ -64,14 +65,14 @@ The advisor leads the *preparation* of the exam. Taking on a doctoral advisee me
 - Agree, before the exam is scheduled, to write questions, grade essays within four weeks of receiving them, and attend a post-exam meeting if needed.
 - Review and comment on the student's draft reading lists within two weeks of receiving them, so that the lists can be finalized on the timeline in Section 3.
 - Draft proposed questions when asked by the advisor. Committee members who are CRP-GSC members are expected to propose questions in all four areas; external members propose questions in Areas 3 and/or 4. The advisor and PhD Program Coordinator may agree to a different division where an external member's expertise is closer to the student's topic than a CRP-GSC member's. Other CRP-GSC members may also propose questions in any area when the PhD Program Coordinator circulates the final reading list.
-- Grade essays within four weeks of receiving them and return grades and comments to the PhD Program Coordinator. CRP-GSC members are expected to grade all four essays, but the advisor and PhD Program Coordinator may make an exception where an external member's expertise is closer to the student's topic; external members grade Essays 3 and/or 4 (and Essays 1 and 2 by agreement with the advisor). External members' grades are advisory, since exam results are a CRP-GSC decision.
+- Grade essays within four weeks of receiving them, without the use of generative AI tools, and return grades and comments to the PhD Program Coordinator. CRP-GSC members are expected to grade all four essays, but the advisor and PhD Program Coordinator may make an exception where an external member's expertise is closer to the student's topic; external members grade Essays 3 and/or 4 (and Essays 1 and 2 by agreement with the advisor). External members' grades are advisory, since exam results are a CRP-GSC decision.
 - Grade any revised essays within two weeks of receiving them.
 
 ### Core-course faculty (Planning Theory and Research Design)
 
 - Always contribute questions for Areas 1 and 2 for every student taking the exam, whether or not they serve on the student's committee, working with the advisor so that the questions connect to the student's specialization and dissertation interests.
 - Write new questions for each student rather than reusing questions from past exams.
-- Grade Essays 1 and 2 for every student.
+- Grade Essays 1 and 2 for every student, without the use of generative AI tools.
 - Review the theory and research design reading lists for every student before the lists are finalized.
 
 ### PhD Program Coordinator
@@ -82,7 +83,8 @@ The PhD Program Coordinator *administers* the exam and supports advisors in lead
 - Answers advisors' and students' questions about the process.
 - Receives the committee roster, reading lists, dissertation summary, and questions on the timeline in Section 3.
 - Shares the near-final reading lists with the CRP-GSC for comment about two months before the exam, and circulates the final lists to the CRP-GSC at least one month before the exam with an invitation to propose questions in any of the four areas.
-- Reviews the assembled questions for clarity and scope. In most cases no changes will be needed, but the coordinator may return the questions to the advisor with comments before the exam is sent.
+- Reviews the assembled questions for quality control (clarity, scope, and fit with the reading lists) and confirms that each essay will have at least three graders. In most cases no changes will be needed, but the coordinator may return the questions to the advisor with comments before the exam is sent. The advisor and committee remain responsible for the substance of the questions.
+- Circulates the academic integrity statement to the student for signature before the exam is released, and keeps the signed statement with the exam record (Section 8).
 - Sets the exam start date with the student and advisor, once the advisor has confirmed that the date and the grading deadline work for the committee.
 - Sends the questions to the student at the start of the exam period and receives the essays at its close.
 - Distributes the essays to the committee and the core-course faculty.
@@ -138,7 +140,7 @@ The planning specialization must be one of the following:
 - Spatial Analytics
 - Transportation
 - Urban Design
-- Special Field (a specialization designed by the student and approved by the CRP-GSC)
+- Special Field (a specialization designed by the student with the advisor and approved by a vote of the CRP-GSC)
 
 The dissertation topic is defined by the student, working closely with the advisor and the committee.
 
@@ -160,18 +162,19 @@ The advisor leads question development.
 - The advisor drafts questions for all four areas, with particular responsibility for Areas 3 (Planning Specialization) and 4 (Dissertation Topic), and solicits proposed questions from all committee members. Committee members who are CRP-GSC members are expected to propose questions in all four areas; external members propose questions in Areas 3 and/or 4. The advisor and PhD Program Coordinator may agree to a different division where an external member's expertise is closer to the student's topic.
 - When the PhD Program Coordinator circulates the final reading lists, other CRP-GSC members are welcome to propose questions for any area.
 - The advisor assembles and refines the final set of questions with the committee and submits it to the PhD Program Coordinator at least two weeks before the exam start date (Section 3).
-- The PhD Program Coordinator reviews the assembled questions for clarity and scope. In most cases no changes will be needed, but the coordinator may return the questions to the advisor with comments; the advisor revises and resubmits before the exam is sent.
+- The PhD Program Coordinator reviews the assembled questions for quality control: clarity, scope, fit with the student's reading lists, and confirmation that each essay will have at least three graders (Section 9). The review is not a second substantive authorship of the questions; the advisor and committee remain responsible for their content. In most cases no changes will be needed, but the coordinator may return the questions to the advisor with comments, and the advisor revises and resubmits before the exam is sent.
 
 ## 8. The Exam Period
 
 - The student, advisor, and PhD Program Coordinator set the start date (Section 3).
+- Before the exam is released, the student signs an academic integrity statement, circulated electronically by the PhD Program Coordinator, affirming that they will not share the exam questions with anyone and will not use generative AI or large language model tools to produce text that they submit as their own. The signed statement is kept with the exam record. Violations are handled under the University's academic integrity policies and may result in a grade of unsatisfactory on the affected essays.
 - The PhD Program Coordinator sends the questions to the student on the start date.
 - The student has 10 days to write one essay in each of the four areas. The essays are due to the PhD Program Coordinator electronically at the same time of day the questions were received, 10 days later.
 - The PhD Program Coordinator immediately distributes the essays to the committee and the core-course faculty for grading.
 
 ## 9. Grading the Essays
 
-Readers grade and return the essays within four weeks. Each essay receives one of the following grades: **pass with honors**, **pass**, **minor revisions required**, **major revisions required**, or **unsatisfactory**. Grades are provisional until any meeting under Section 10 concludes. A pass with honors requires unanimity on all four essays.
+Every essay is graded by at least three readers. In most cases these are the advisor and the other CRP-GSC members of the committee, plus the core-course instructor for Essays 1 and 2; where an external member reads in place of a CRP-GSC member (Section 2), the advisor and PhD Program Coordinator make sure the minimum is still met. Readers grade independently and do not use generative AI or large language model tools in any part of grading. Readers grade and return the essays within four weeks. Each essay receives one of the following grades: **pass with honors**, **pass**, **minor revisions required**, **major revisions required**, or **unsatisfactory**. Grades are provisional until any meeting under Section 10 concludes. A pass with honors requires unanimity on all four essays.
 
 Who grades what:
 
@@ -233,9 +236,10 @@ The University of Texas at Austin
 8. ☐ I have submitted my one- to two-page dissertation summary with my final reading lists (required).
 9. ☐ My advisor has submitted the exam questions to the PhD Program Coordinator (at least 2 weeks before the exam).
 10. ☐ My advisor, the PhD Program Coordinator, and I have confirmed my exam start date.
-11. ☐ **I have written one essay in each of the four areas and submitted them to the PhD Program Coordinator within 10 days.**
-12. ☐ I have received my results letter (within 5 weeks of submitting).
-13. ☐ I have submitted any required revisions to the PhD Program Coordinator (within 4 weeks of the results letter).
-14. ☐ **I have received my final results (within 3 weeks of submitting revisions).**
+11. ☐ I have signed the academic integrity statement sent by the PhD Program Coordinator.
+12. ☐ **I have written one essay in each of the four areas and submitted them to the PhD Program Coordinator within 10 days.**
+13. ☐ I have received my results letter (within 5 weeks of submitting).
+14. ☐ I have submitted any required revisions to the PhD Program Coordinator (within 4 weeks of the results letter).
+15. ☐ **I have received my final results (within 3 weeks of submitting revisions).**
 
 **Exam phase complete—on to the proposal defense.**

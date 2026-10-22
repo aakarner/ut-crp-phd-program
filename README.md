@@ -20,6 +20,12 @@ policies/
   dissertation-defense/index.md      Adopted text, verbatim, with transcription notes
   three-article-dissertation/index.md
   methods-requirements/index.md      Qual/quant requirements and recommended course lists
+guides/
+  index.md                       Step-by-step guides landing page (guidance, not policy)
+  proposal-defense.md            Proposal defense through candidacy
+  dissertation-defense.md        Dissertation defense through graduation (update the
+                                 OGPS deadline table each semester)
+faq.md                           Frequently asked questions (guidance, not policy)
 ```
 
 ## Conventions
