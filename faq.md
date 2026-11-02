@@ -1,6 +1,6 @@
 ---
 title: FAQ
-nav_order: 8
+nav_order: 9
 ---
 
 # Frequently Asked Questions
@@ -9,7 +9,7 @@ Graduate Program in Community and Regional Planning
 School of Architecture  
 The University of Texas at Austin
 
-> **Guidance, not policy.** This page collects practical answers to the questions PhD students ask most often. Where an answer is related to a rule, it links to the governing policy. Where this page and a policy differ, the policy governs. The PhD Program Coordinator updates this page as questions come in, without a GSC vote. Last updated September 2026.
+> **Guidance, not policy.** This page collects practical answers to the questions PhD students ask most often. Where an answer is related to a rule, it links to the governing policy. Where this page and a policy differ, the policy governs. The PhD Program Coordinator updates this page as questions come in, without a GSC vote. Last updated November 2026.
 
 **Contents:** [Who to ask](#who-to-ask) · [Getting started](#getting-started) · [Coursework and methods](#coursework-and-methods) · [Comprehensive exam](#comprehensive-exam) · [Committee, proposal, and candidacy](#committee-proposal-and-candidacy) · [Dissertation and defense](#dissertation-and-defense) · [Funding, travel, and employment](#funding-travel-and-employment) · [Registration and logistics](#registration-and-logistics) · [International students](#international-students) · [Prospective students](#prospective-students)
 
@@ -138,13 +138,9 @@ The policy says roughly 35–40 minutes; committees often ask for shorter, aroun
 ## Funding, travel, and employment
 
 **How do I get conference travel funding, and how much is available?**
-Three sources, all coordinated by the PhD Program Coordinator, who advertises them together each fall and spring:
+See [Conference Travel Funding](policies/conference-travel-funding/) for the full rules. In short: the program aims to give every PhD student one department-funded conference trip, worth at least $1,300, over their time in the program, from UTSOA Dean's Office funds and the Office of Graduate and Postdoctoral Studies' Professional Development Awards. Travel paid by a faculty grant doesn't count toward it. Students can receive one award per academic year; after a student has received $1,300, we may still be able to support additional travel, depending on funding availability.
 
-1. **UTSOA Dean's conference support.** Every CRP PhD student is intended to receive one travel award of $1,300 during their time in the program, preferably to present an accepted paper. If your faculty PI's grant covers part of a trip, this fund can top it up to $1,300.
-2. **Professional Development Awards from the Office of Graduate and Postdoctoral Studies.** A small annual pool (about $1,100 for the program) for students presenting original UT research. Requires proof of acceptance, documentation of travel, and a short post-conference report; a registration hold can follow if the report isn't submitted.
-3. **CRP program funds**, as available.
-
-To apply, send the coordinator the Student Professional Development form, your abstract, and proof of acceptance. Priority goes to students presenting original, peer-reviewed work, to those who haven't yet had a funded trip, and to those on the job market. Applying once covers all three sources; the coordinator routes it. Apply for the ACSP Doctoral Workshop separately (deadline usually August).
+The call goes out each fall and covers travel for the whole year, so tell the coordinator about spring and summer conferences then too. To apply, send the coordinator the application form, your abstract, proof of acceptance, a note on why the conference matters for you, and any other support you've received for the trip. Applying once covers both sources; the coordinator routes it. Apply for the ACSP Doctoral Workshop separately (deadline usually August).
 
 **Can I hold a summer GRA and also keep a fellowship or scholarship?**
 You can shift to another source of support as long as your total support doesn't fall below what your offer letter promised; the program avoids double-paying from school resources. Fellowship enrollment requirements can sometimes be waived by the coordinator. A summer GRA usually requires enrolling in an independent study, which need not carry deliverables.

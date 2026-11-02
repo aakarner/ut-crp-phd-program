@@ -20,6 +20,7 @@ Policies are added here as the GSC works through them. Adopted policies appear a
 | [Dissertation Defense Policy](policies/dissertation-defense/) | Adopted April 2025 | Transcribed September 2026 |
 | [Three-Article Dissertation Policy](policies/three-article-dissertation/) | Adopted May 14, 2024 | Transcribed September 2026 |
 | [Methods Course Requirements](policies/methods-requirements/) (qualitative and quantitative; recommended courses) | Adopted; recommended course lists likely outdated and due for review | Transcribed September 2026 |
+| [Conference Travel Funding](policies/conference-travel-funding/) | Program practice set by the PhD Program Coordinator (not a GSC policy) | November 2026 |
 
 ## Step-by-step guides
 
