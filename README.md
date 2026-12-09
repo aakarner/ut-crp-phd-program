@@ -27,7 +27,9 @@ guides/
   proposal-defense.md            Proposal defense through candidacy
   dissertation-defense.md        Dissertation defense through graduation (update the
                                  OGPS deadline table each semester)
-faq.md                           Frequently asked questions (guidance, not policy)
+faq.md                           FAQ landing page (guidance, not policy)
+faq/current-students.md          FAQ for current PhD students
+faq/prospective-students.md      FAQ for PhD applicants
 ```
 
 ## Conventions

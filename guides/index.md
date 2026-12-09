@@ -20,4 +20,4 @@ The University of Texas at Austin
 
 It is the student's responsibility to keep track of the timelines in these guides. Advisors: please read the steps marked for you, especially the required emails to the committee before a dissertation defense.
 
-Questions: contact the PhD Program Coordinator at [phdcrp@utexas.edu](mailto:phdcrp@utexas.edu). For who handles registration, forms, and signatures, see [Who to ask](../faq.md#who-to-ask) in the FAQ.
+Questions: contact the PhD Program Coordinator at [phdcrp@utexas.edu](mailto:phdcrp@utexas.edu). For who handles registration, forms, and signatures, see [Who to ask](../faq/current-students.md#who-to-ask) in the FAQ for Current Students.

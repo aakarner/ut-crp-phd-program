@@ -28,7 +28,7 @@ Practical, in-order instructions for students and advisors approaching a milesto
 
 ## Frequently asked questions
 
-Practical answers to the questions students ask most, organized by milestone, with a table of who to ask for what: [FAQ](faq.md). It is guidance, not policy; where it and a policy differ, the policy governs.
+Practical answers to the questions the coordinator is asked most, in two parts: the [FAQ for Current Students](faq/current-students.md), organized by milestone, with a table of who to ask for what; and the [FAQ for Prospective Students](faq/prospective-students.md), covering the application, test scores, eligibility, and funding. Both are guidance, not policy; where they and a policy differ, the policy governs.
 
 ## Student forms
 

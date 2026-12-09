@@ -33,7 +33,7 @@ Each area offers a choice of questions. You answer one question per area, for fo
 
 - **Finish your coursework.** You should have completed your required coursework before you take the exam. If you'll still be finishing a course, check with the PhD Program Coordinator.
 - **Start planning early.** From the first reading list draft through any revisions, the process takes roughly six to eight months. Tell the PhD Program Coordinator when you intend to take the exam **at least a semester ahead**. Your annual progress review is a good time to raise it.
-- **Consider an independent study.** Many students take an independent study the semester before comps to read for the exam with a committee member. Agree on deliverables and a meeting schedule with the faculty sponsor; annotated bibliographies or short synthesis memos are common. One independent study with CRP core faculty may count toward your specialization; see the [FAQ](../faq.md#coursework-and-methods).
+- **Consider an independent study.** Many students take an independent study the semester before comps to read for the exam with a committee member. Agree on deliverables and a meeting schedule with the faculty sponsor; annotated bibliographies or short synthesis memos are common. One independent study with CRP core faculty may count toward your specialization; see the [FAQ](../faq/current-students.md#coursework-and-methods).
 
 ## Step-by-step
 
