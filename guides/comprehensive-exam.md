@@ -10,9 +10,20 @@ Graduate Program in Community and Regional Planning
 School of Architecture  
 The University of Texas at Austin
 
-*For students and advisors. Guidance, not policy: the [Comprehensive Exam Policy](../policies/comprehensive-exam/2025-07-adopted.md) adopted July 2025 governs. Last updated October 2026.*
+*For students and advisors. Guidance, not policy: the [Comprehensive Exam Policy](../policies/comprehensive-exam/2025-07-adopted.md) adopted July 2025 governs. Last updated December 2026.*
 
-> **The policy is under revision.** A revised Comprehensive Exam Policy is under CRP-GSC review in fall 2026 ([current draft](../policies/comprehensive-exam/)). Until a revision is adopted, the July 2025 policy applies. This guide will be updated if the rules change. If your exam is coming up soon, confirm the details with the PhD Program Coordinator.
+> **The exam format is changing.** The CRP-GSC has voted to move to a three-essay comprehensive exam. The new format will be required for exams taken in fall 2027 or later.
+>
+> **If you're taking the exam before fall 2027,** you can choose between:
+>
+> - **The current format:** four essays over 10 days, as described in this guide. This is the default.
+> - **The new format:** three essays, if you and your advisor agree. Your reading list will have three sections instead of four.
+>
+> The exam period and page limit for the new format aren't final yet. PhD students will be asked for feedback on both in spring 2027, before the CRP-GSC votes.
+>
+> Decide on a format with your advisor before you finalize your reading lists, and tell the PhD Program Coordinator which one you've chosen when you set your exam date. Everything else in this guide, including the deadlines for reading lists, applies to both formats, except where it refers to four essays or areas, essay numbers, 10 days, or 20 pages.
+>
+> Until the revised policy is adopted, the July 2025 policy otherwise applies. This guide will be updated when the new policy is final.
 
 **Contents:** [What the exam is](#what-the-exam-is) · [Before you start](#before-you-start) · [Step-by-step](#step-by-step) · [Reading lists](#reading-lists) · [During the exam](#during-the-exam) · [Grading and revisions](#grading-and-revisions) · [Timeline at a glance](#timeline-at-a-glance)
 

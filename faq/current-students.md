@@ -85,7 +85,7 @@ It is offered when the incoming cohort is large enough to sustain it. It will be
 The governing document is the [Comprehensive Exam Policy](../policies/comprehensive-exam/). Its "Who Does What" section and the checklist at the end answer most procedural questions. For the steps in order, including how to build your reading lists, see the [comprehensive exam guide](../guides/comprehensive-exam.md). Highlights:
 
 **Which version of the policy applies to my exam?**
-The adopted July 2025 policy (four essays over 10 days) applies until the GSC adopts a revision. A revision is under review; when it's adopted, the policy page will say when it takes effect and whom it applies to.
+For exams before fall 2027, the default is the current format (four essays over 10 days). You can choose the new three-essay format if you and your advisor agree. The new format is required for exams taken in fall 2027 or later. See the note at the top of the [comprehensive exam guide](../guides/comprehensive-exam.md).
 
 **What is the format?**
 Four written essays over 10 days: Planning Theory, Research Design, Planning Specialization, and Dissertation Topic. Each area offers two or three questions and you answer one. Each essay may be up to 20 double-spaced pages. Questions are tied to your approved reading list, and theory and research design questions are written to connect to your specialization. You receive the exam by email from phdcrp@utexas.edu and return the essays electronically, in both Word and PDF, to the PhD Program Coordinator by the same time of day 10 days later. Generative AI tools may not be used, and you may not share the questions.
@@ -171,8 +171,11 @@ Awards can be paid before you travel or reimbursed afterward. You must be enroll
 **Can I use the CRP General Travel Fund too?**
 The CRP General Travel Fund is a separate program run by the CRP Program Director. It's an option for trips the PhD award doesn't cover, for example a second conference in the same year, but not an additional source for a trip that already has PhD travel support.
 
-**How are dissertation fellowships and other internal fellowships awarded?**
-You don't apply; every eligible student is considered automatically. The coordinator looks at the program's needs as a whole, the support each student has already received, and support already committed. Students remain eligible after advancing to candidacy. For university-wide fellowships that require a department nomination, such as the Outstanding Graduate Research Fellowship, the coordinator makes the nomination; there is no student application.
+**Are there continuing fellowships or dissertation writing fellowships, and how do I apply?**
+Yes, both exist, and there's no separate application for either. The PhD Program Coordinator decides how they're allocated, and every eligible student is considered automatically.
+
+- **Dissertation writing fellowships.** These support students in the writing stage, and you remain eligible after advancing to candidacy. In allocating them, the coordinator looks at the program's needs as a whole, the support each student has already received, and support already committed.
+- **Continuing fellowships.** The university's continuing fellowship is now called the Outstanding Graduate Research Fellowship. It requires a department nomination, and the coordinator makes the nomination; students don't apply.
 
 **How much is my fellowship stipend, and can I move it to a different year?**
 Your offer or award letter states the amount and terms. To defer or move a fellowship administered by the Office of Graduate and Postdoctoral Studies, the request has to come from you, to that office's fellowships staff; the coordinator can't make it on your behalf, though they're happy to advise first.
