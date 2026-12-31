@@ -4,7 +4,9 @@ parent: Comprehensive Exam Policy
 nav_order: 1
 ---
 
-# What Changed and Why: Comprehensive Exam Policy Revision (Draft, September 2026)
+# What Changed and Why: Comprehensive Exam Policy Revision (September 2026)
+
+> **This page was written while the revision was a draft.** The revised policy is now in effect, except the exam period and page limit for the new three-essay format. This page doesn't cover the move to three essays.
 
 This page explains how the [revised draft](index.md) differs from the [policy adopted in July 2025](2025-07-adopted.md), what prompted each change, and what we hope it will accomplish. The draft was first circulated on September 19, 2026 and revised on September 25 after a round of comments from current and past PhD Program Coordinators; changes 9–15 below come from that review. We put this together to provide additional background for GSC members who are less familiar with comprehensive exam policies and procedures. A line-by-line comparison is available as a [side-by-side diff](diff.html), though because the revision reorganizes the document that view overstates the change.
 
@@ -146,23 +148,15 @@ The September 25 revision adjusted the lead times after review: final reading li
 
 **Expected outcome.** No essay is decided by two readers; the flexibility clause cannot be used to thin out the committee.
 
-### 17. Academic integrity statement signed by the student (Sections 2 and 8)
+### 17. No generative AI in writing questions or grading (Sections 2, 7, and 9)
 
-**Change.** Before the exam is released, the student signs an academic integrity statement, circulated electronically by the PhD Program Coordinator, affirming that they will not share the questions with anyone and will not use generative AI or large language model tools to produce text they submit as their own. The signed statement is kept with the exam record.
+**Change.** Readers grade independently and do not use generative AI or large language model tools in any part of grading. Faculty also do not use these tools to write, select, or assemble the exam questions.
 
-**Why.** Recent exam documents have included this language in their instructions, but the student has never been asked to acknowledge it, and there is no record that they did. Exam questions have circulated among students in the past. Generative AI tools now make it easy to produce plausible essay text, and the exam's purpose—demonstrating the student's own command of the literature—depends on the work being theirs. A signed statement sets the expectation plainly and gives the program a record if a question later arises.
+**Why.** The exam asks faculty to judge a student's thinking and writing. Delegating any of that judgment to a model would undermine the exam's purpose, raise confidentiality concerns about student work, and be hard to square with asking students not to use the same tools. The same reasoning applies to the questions, which should be written by faculty for the individual student. The CRP faculty agreed not to use AI for this work, and the policy makes that explicit, so the expectation is the same for faculty and students.
 
-**Expected outcome.** Shared understanding of the rules before the clock starts, and a clear basis for action if they are broken.
+**Expected outcome.** Questions and grading that reflect the faculty's own judgment, and a rule students can see applies to faculty as well.
 
-### 18. No generative AI in grading (Sections 2 and 9)
-
-**Change.** Readers grade independently and do not use generative AI or large language model tools in any part of grading.
-
-**Why.** The exam asks faculty to judge a student's thinking and writing. Delegating any of that judgment to a model would undermine the exam's purpose, raise confidentiality concerns about student work, and be hard to square with asking students not to use the same tools. The GSC agreed on October 1 that the expectation should be explicit and symmetric.
-
-**Expected outcome.** Grading that reflects the readers' own assessment, and a rule students can see applies to faculty as well.
-
-### 19. Special Field approval confirmed (Section 5)
+### 18. Special Field approval confirmed (Section 5)
 
 **Change.** The policy now says a Special Field is designed by the student with the advisor and approved by a vote of the CRP-GSC. See change 6.
 

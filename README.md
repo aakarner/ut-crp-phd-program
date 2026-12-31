@@ -12,7 +12,7 @@ _config.yml                      Site configuration (Jekyll, just-the-docs theme
 policies/
   comprehensive-exam/
     index.md                     Current text (draft or adopted; see status header)
-    2025-07-adopted.md           Text as adopted July 2025, for reference
+    2025-07-adopted.md           Previous policy (July 2025), for reference
     changes.md                   Summary of what changed and why
     diff.html                    Side-by-side line diff of the two versions
     changes.diff                 Unified diff (for git/GitHub users)
@@ -22,8 +22,8 @@ policies/
   methods-requirements/index.md      Qual/quant requirements and recommended course lists
 guides/
   index.md                       Step-by-step guides landing page (guidance, not policy)
-  comprehensive-exam.md          Comp exam and reading lists (follows the adopted July 2025
-                                 policy; update if the GSC adopts the revision)
+  comprehensive-exam.md          Comp exam and reading lists (follows the revised policy;
+                                 update once the three-essay details are final)
   proposal-defense.md            Proposal defense through candidacy
   dissertation-defense.md        Dissertation defense through graduation (update the
                                  OGPS deadline table each semester)

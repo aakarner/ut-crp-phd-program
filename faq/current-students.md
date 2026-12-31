@@ -82,7 +82,7 @@ It is offered when the incoming cohort is large enough to sustain it. It will be
 
 ## Comprehensive exam
 
-The governing document is the [Comprehensive Exam Policy adopted July 2025](../policies/comprehensive-exam/2025-07-adopted.md). The checklist at the end covers the main steps. For the steps in order, including how to build your reading lists, see the [comprehensive exam guide](../guides/comprehensive-exam.md). Highlights:
+The governing document is the [Comprehensive Exam Policy](../policies/comprehensive-exam/index.md). Its "Who Does What" section and the checklist at the end answer most procedural questions. For the steps in order, including how to build your reading lists, see the [comprehensive exam guide](../guides/comprehensive-exam.md). Highlights:
 
 **Which version of the policy applies to my exam?**
 For exams before fall 2027, the default is the current format (four essays over 10 days). You can choose the new three-essay format if you and your advisor agree. The new format is required for exams taken in fall 2027 or later. See the note at the top of the [comprehensive exam guide](../guides/comprehensive-exam.md).
@@ -94,10 +94,10 @@ Four written essays over 10 days: Planning Theory, Research Design, Planning Spe
 When your coursework is complete or nearly so, your committee is formed, and your reading list is final. Most students finish all required coursework and take the exam the following semester. Taking it while still enrolled in a course is possible but not ideal, since the exam takes 10 full days. There are no fixed exam periods; most students schedule near the beginning or end of a semester when faculty are available. A common winter window is the week before or the first week of the spring semester. Tell the coordinator at least a semester ahead.
 
 **What's the timeline for reading lists?**
-Send a draft to your committee at least three months before the exam and the final list at least two months before. The instructors of the doctoral Planning Theory and Research Design courses review those two lists. With your final lists, send a one- to two-page summary of your planned dissertation; it helps the committee write questions. Ask students who recently took the exam if you can see their lists.
+Send a draft to your committee about three months before the exam. A near-final list goes to the coordinator about two months before, to share with the CRP-GSC for comment, and the final list is due at least one month before. The instructors of the doctoral Planning Theory and Research Design courses review your theory and research design lists before they're final. A one- to two-page summary of your planned dissertation is required with your final lists; it helps the committee write questions. Ask students who recently took the exam if you can see their lists.
 
 **Who writes and grades the questions?**
-Your advisor leads: they circulate your final lists to the committee and gather questions, and the coordinator administers the exam. Committee members who are CRP-GSC faculty propose questions in all four areas; the Planning Theory and Research Design instructors always contribute to Areas 1 and 2; external members contribute in Areas 3 and/or 4. GSC readers grade all four essays; external members' grades are advisory. Readers have four weeks; the coordinator synthesizes the grades into a results letter within five.
+Your advisor leads: they circulate your final lists to the committee and gather questions, and the coordinator administers the exam. Committee members who are CRP-GSC faculty propose questions in all four areas; the Planning Theory and Research Design instructors always contribute to Areas 1 and 2; external members contribute in Areas 3 and/or 4. Faculty may not use generative AI to write or assemble the questions or to grade. GSC readers grade all four essays; external members' grades are advisory. Readers have four weeks; the coordinator synthesizes the grades into a results letter within five.
 
 **Do I need paperwork to put someone on my comps committee?**
 No. There is no Office of Graduate and Postdoctoral Studies form at this stage; the committee is formalized later, at candidacy. You or your advisor sends the coordinator the full roster before the exam is scheduled.

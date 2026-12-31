@@ -14,7 +14,8 @@ Notable changes to the policies and guidance on this site, newest first. Minor c
 ## December 2026
 
 - **Comprehensive exam:** Added notes that the exam is moving to a three-essay format, required for exams taken in fall 2027 or later. Before then, students can opt in if they and their advisor agree. See the [comprehensive exam guide](guides/comprehensive-exam.md).
-- **Comprehensive exam:** Clarified that the [July 2025 policy](policies/comprehensive-exam/2025-07-adopted.md) is in effect and that the revised draft is not.
+- **Comprehensive exam:** The revised [Comprehensive Exam Policy](policies/comprehensive-exam/index.md) is now in effect, except the exam period and page limit for the three-essay format. Final reading lists are due at least one month before the exam instead of two, a dissertation summary is required with them, questions are due at least two weeks before the exam, and there are no fixed exam periods.
+- **Comprehensive exam:** Faculty may not use generative AI to write or assemble exam questions or to grade essays. Students were already barred from using it to answer the questions.
 - **Committees:** Clarified that the external member of a comprehensive exam or dissertation committee can be from UT or from another institution, and that UT faculty in other departments count as external unless they're on the CRP-GSC.
 - **FAQ:** Split into separate pages for [current](faq/current-students.md) and [prospective](faq/prospective-students.md) students, with new questions added.
 

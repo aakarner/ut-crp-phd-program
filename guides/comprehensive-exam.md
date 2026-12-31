@@ -10,7 +10,7 @@ Graduate Program in Community and Regional Planning
 School of Architecture  
 The University of Texas at Austin
 
-*For students and advisors. Guidance, not policy: the [Comprehensive Exam Policy](../policies/comprehensive-exam/2025-07-adopted.md) adopted July 2025 governs. Last updated December 2026.*
+*For students and advisors. Guidance, not policy: the [Comprehensive Exam Policy](../policies/comprehensive-exam/index.md) governs. Last updated December 2026.*
 
 > **The exam format is changing.** The CRP-GSC has voted to move to a three-essay comprehensive exam. The new format will be required for exams taken in fall 2027 or later.
 >
@@ -23,7 +23,7 @@ The University of Texas at Austin
 >
 > Decide on a format with your advisor before you finalize your reading lists, and tell the PhD Program Coordinator which one you've chosen when you set your exam date. Everything else in this guide, including the deadlines for reading lists, applies to both formats, except where it refers to four essays or areas, essay numbers, 10 days, or 20 pages.
 >
-> Until the revised policy is adopted, the July 2025 policy otherwise applies. This guide will be updated when the new policy is final.
+> The rest of the revised [Comprehensive Exam Policy](../policies/comprehensive-exam/index.md) is in effect now. This guide will be updated when the exam period and page limit for the new format are final.
 
 **Contents:** [What the exam is](#what-the-exam-is) · [Before you start](#before-you-start) · [Step-by-step](#step-by-step) · [Reading lists](#reading-lists) · [During the exam](#during-the-exam) · [Grading and revisions](#grading-and-revisions) · [Timeline at a glance](#timeline-at-a-glance)
 
@@ -42,7 +42,7 @@ Each area offers a choice of questions. You answer one question per area, for fo
 
 ## Before you start
 
-- **Finish your coursework.** You should have completed your required coursework before you take the exam. If you'll still be finishing a course, check with the PhD Program Coordinator.
+- **Finish your coursework.** Ideally, you'll have completed all your required coursework before you take the exam. If you'll still be finishing a course, check with the PhD Program Coordinator.
 - **Start planning early.** From the first reading list draft through any revisions, the process takes roughly six to eight months. Tell the PhD Program Coordinator when you intend to take the exam **at least a semester ahead**. Your annual progress review is a good time to raise it.
 - **Consider an independent study.** Many students take an independent study the semester before comps to read for the exam with a committee member. Agree on deliverables and a meeting schedule with the faculty sponsor; annotated bibliographies or short synthesis memos are common. One independent study with CRP core faculty may count toward your specialization; see the [FAQ](../faq/current-students.md#coursework-and-methods).
 
@@ -62,31 +62,23 @@ You and your advisor must get each member's agreement to (1) write questions, (2
 
 ### 2. Define your specialization and dissertation topic
 
-With your advisor, committee, and the PhD Program Coordinator, settle on your planning specialization and your dissertation topic. The specialization must be one of the areas listed in [Section 4 of the policy](../policies/comprehensive-exam/2025-07-adopted.md#4-defining-the-planning-specialization-and-dissertation-topic), or a Special Field you design yourself, which must be approved by the program. If you're proposing a Special Field, start early so it's approved before your reading lists are final.
+With your advisor, committee, and the PhD Program Coordinator, settle on your planning specialization and your dissertation topic. The specialization must be one of the areas listed in [Section 5 of the policy](../policies/comprehensive-exam/index.md#5-defining-the-planning-specialization-and-dissertation-topic), or a Special Field you design yourself, which must be approved by a vote of the CRP-GSC. If you're proposing a Special Field, start early so it's approved before your reading lists are final.
 
-### 3. Draft your reading lists (at least three months before the exam)
+### 3. Draft your reading lists (about three months before the exam)
 
 Prepare a reading list for each of the four areas and send the draft to your advisor and committee. See [Reading lists](#reading-lists) below for what goes in them and who reviews them.
 
-### 4. Finalize your reading lists (at least two months before the exam)
+### 4. Finalize your reading lists (at least one month before the exam)
 
-Revise the lists based on feedback. You or your advisor then send the **final** lists to the PhD Program Coordinator and your external committee members. Include a **one- to two-page summary of your proposed dissertation research**. The policy encourages rather than requires it, but committees rely on it to write good questions, especially for Essay 4, and it gives you a head start on your proposal.
+Revise the lists based on feedback. About two months before the exam, you or your advisor send the near-final lists to the PhD Program Coordinator, who shares them with the CRP-GSC for comment. Your advisor then sends the **final** lists to the PhD Program Coordinator and your committee at least one month before the exam. Include a **one- to two-page summary of your proposed dissertation research**. The summary is required: committees rely on it to write good questions, especially for Essay 4, and it gives you a head start on your proposal.
 
 Once the lists are final, the PhD Program Coordinator circulates them to the CRP-GSC, and any member may propose questions.
 
 ### 5. Set the start date
 
-You, your advisor, and the PhD Program Coordinator agree on the start date and time. Your advisor confirms that the committee can grade on the resulting timeline. The questions are assembled by your advisor from committee members, the core-course faculty, and any other CRP-GSC members who contribute, and are submitted to the coordinator a few weeks before the exam. You don't take part in this step.
+You, your advisor, and the PhD Program Coordinator agree on the start date and time. Your advisor confirms that the committee can grade on the resulting timeline. The questions are assembled by your advisor from committee members, the core-course faculty, and any other CRP-GSC members who contribute, and are submitted to the coordinator at least two weeks before the exam. You don't take part in this step.
 
-**When to schedule.** The adopted policy sets three exam windows, each with its own reading list and question deadlines:
-
-| Window | Draft reading list | Final reading list | Questions to coordinator | Exam starts |
-|---|---|---|---|---|
-| Spring/early summer | January 15 | February 15 | April 15 | Soon after the last class day in May |
-| Late summer/fall | April 15 | May 15 | July 30 | Last week of August or first week of September |
-| Winter | August 15 | September 15 | December 1 | Week before or first week of the spring semester |
-
-In practice, dates are set with the coordinator and can fall outside these windows. Whatever date you choose, work backward from it using the three- and two-month reading list deadlines. Exams near the beginning or end of a semester are easiest to staff; mid-summer is the hardest time to get questions written and essays graded.
+**When to schedule.** There are no fixed exam periods. Choose a date that works for you and your committee, then work backward from it: draft reading lists about three months before, final lists at least one month before, and questions at least two weeks before. Exams near the beginning or end of a semester are easiest to staff; mid-summer is the hardest time to get questions written and essays graded.
 
 ## Reading lists
 
@@ -96,9 +88,9 @@ In practice, dates are set with the coordinator and can fall outside these windo
 
 **Who reviews it.**
 
-- **Your committee** reviews the draft and comments promptly, so you have time to absorb any additions.
+- **Your committee** reviews the draft and comments within two weeks, so you have time to absorb any additions.
 - **The instructors of the doctoral Planning Theory and Research Design courses** review your theory and research design lists before they are finalized. Ask your advisor to help arrange this.
-- **The CRP-GSC** is invited to review and comment on every student's list.
+- **The CRP-GSC** is invited to review and comment on every student's list. The PhD Program Coordinator shares your near-final lists with them about two months before the exam.
 
 **Tips.**
 
@@ -125,7 +117,7 @@ In practice, dates are set with the coordinator and can fall outside these windo
 
 **Results letter.** The PhD Program Coordinator combines the readers' grades and comments into a single results letter, usually within about five weeks of your submission.
 
-**Revisions.** You get **one round** of revisions and **four weeks** to complete them. Send the PhD Program Coordinator both a tracked-changes and a clean version of each revised essay, in Word. Revised essays are graded **pass** or **unsatisfactory**, within two weeks. A reader who doesn't respond in that time without having made other arrangements is understood to have awarded a pass. There is no further revision or retake. If a revised essay is graded unsatisfactory, the policy's process for deciding the outcome applies; see [Section 9 of the policy](../policies/comprehensive-exam/2025-07-adopted.md#9-reading-and-grading-the-revised-comprehensive-exam-essays).
+**Revisions.** You get **one round** of revisions and **four weeks** to complete them. Send the PhD Program Coordinator both a tracked-changes and a clean version of each revised essay, in Word. Revised essays are graded **pass** or **unsatisfactory**, within two weeks. A reader who doesn't respond in that time without having made other arrangements is understood to have awarded a pass. There is no further revision or retake. If a revised essay is graded unsatisfactory, the policy's process for deciding the outcome applies; see [Section 11 of the policy](../policies/comprehensive-exam/index.md#11-unsatisfactory-outcomes).
 
 **After you pass.** The coordinator lets you and your advisor know. You can schedule your proposal defense right away, and must hold it within two long semesters; see the [proposal defense guide](proposal-defense.md).
 
@@ -136,11 +128,12 @@ In practice, dates are set with the coordinator and can fall outside these windo
 | At least a semester before | Student | Tell the PhD Program Coordinator your intended exam date |
 | Before scheduling | Student, advisor | Form the committee; confirm members will write questions, grade, and meet if needed |
 | Before scheduling | Advisor | Send the committee roster and contact information to the coordinator |
-| At least 3 months before | Student | Draft reading lists in four areas to your advisor and committee |
+| About 3 months before | Student | Draft reading lists in four areas to your advisor and committee |
 | Before the lists are final | Core-course faculty, committee, CRP-GSC | Review and comment on the lists |
-| At least 2 months before | Student or advisor | Final reading lists, plus dissertation summary, to the coordinator and external members |
+| About 2 months before | Student or advisor | Near-final reading lists to the coordinator, who shares them with the CRP-GSC for comment |
+| At least 1 month before | Advisor | Final reading lists, plus your dissertation summary, to the coordinator and committee |
 | After lists are final | PhD Program Coordinator | Circulate final lists to the CRP-GSC with an invitation to propose questions |
-| A few weeks before | Advisor | Assembled questions to the coordinator |
+| At least 2 weeks before | Advisor | Assembled questions to the coordinator |
 | Day 1 | PhD Program Coordinator | Exam emailed from phdcrp@utexas.edu |
 | Day 10, same time | Student | Essays, in Word and PDF, to the coordinator and committee |
 | Within 4 weeks | Readers | Grades and comments to the coordinator |

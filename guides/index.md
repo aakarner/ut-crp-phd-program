@@ -14,7 +14,7 @@ The University of Texas at Austin
 
 | Milestone | Guide | Governing policy |
 |---|---|---|
-| Comprehensive exam and reading lists | [Comprehensive exam guide](comprehensive-exam.md) | [Comprehensive Exam Policy](../policies/comprehensive-exam/2025-07-adopted.md) (adopted July 2025; three-essay format required fall 2027; [revision under review](../policies/comprehensive-exam/)) |
+| Comprehensive exam and reading lists | [Comprehensive exam guide](comprehensive-exam.md) | [Comprehensive Exam Policy](../policies/comprehensive-exam/index.md) (three-essay format required fall 2027) |
 | Dissertation proposal defense and candidacy | [Proposal defense guide](proposal-defense.md) | [Proposal Defense Policy](../policies/proposal-defense/); [Three-Article Dissertation Policy](../policies/three-article-dissertation/) |
 | Dissertation defense and graduation | [Dissertation defense guide](dissertation-defense.md) | [Dissertation Defense Policy](../policies/dissertation-defense/) |
 
