@@ -30,6 +30,7 @@ guides/
 faq.md                           FAQ landing page (guidance, not policy)
 faq/current-students.md          FAQ for current PhD students
 faq/prospective-students.md      FAQ for PhD applicants
+changelog.md                     Notable changes across the site, newest first
 ```
 
 ## Conventions
@@ -40,6 +41,7 @@ faq/prospective-students.md      FAQ for PhD applicants
 - The role is always written **PhD Program Coordinator**.
 - The unit's name is **Graduate Program in Community and Regional Planning** when naming it as an institution (headers, bylines, footer). The doctoral track within it is "the PhD program" (descriptive, no "in Community and Regional Planning" tail). Never the bare "Program in Community and Regional Planning."
 - The site is labeled **beta**: the PhD Handbook governs until the site is finalized. The notice appears in three places, and all three should be removed together when the site is finalized: the banner block in `_includes/head_custom.html`, the first sentence of `footer_content` in `_config.yml`, and the opening paragraphs of `index.md`.
+- When a change affects what students or advisors do, add a one-line entry to `changelog.md` under the current month. Skip typo and formatting fixes.
 - This repository is public. It holds policy text only: no student records, exam questions, essays, grades, or correspondence.
 
 ## How to edit

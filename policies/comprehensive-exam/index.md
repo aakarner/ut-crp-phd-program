@@ -17,6 +17,8 @@ The University of Texas at Austin
 | **Prepared by** | Alex Karner, PhD Program Coordinator, September 2026 |
 | **Last revised** | October 1, 2026, incorporating GSC discussion of October 1 and review comments from current and past PhD Program Coordinators |
 
+> **This draft is out of date and isn't in effect.** Since it was last revised, the CRP-GSC has voted to move to a three-essay exam, required for exams taken in fall 2027 or later. This page still describes four essays and will be updated once the exam period and page limit are settled. Until a revised policy is adopted, the [July 2025 policy](2025-07-adopted.md) governs, including its reading list deadlines. Before fall 2027, students can opt in to the three-essay format if they and their advisor agree. See the [comprehensive exam guide](../../guides/comprehensive-exam.md).
+
 ## 1. Purpose
 
 The comprehensive exam is the point at which a student demonstrates readiness to move from coursework to dissertation research. Through four written essays, the student shows:
@@ -118,7 +120,7 @@ The full process, including one round of revisions, takes roughly one semester. 
 Before the exam can be scheduled, the student and advisor form a comprehensive exam committee of at least four members.
 
 - The chair must be a member of the CRP-GSC and should be the intended chair of the student's dissertation committee.
-- At least one member must be from a program or department outside the CRP-GSC. Additional external members may be from outside UT Austin.
+- At least one member must be from outside the CRP-GSC. External members can be from UT or from another institution.
 - Each member must agree to (1) propose questions for the exam (CRP-GSC members in all four areas; external members in Areas 3 and/or 4), (2) grade the essays within four weeks of receiving them (external members grade Essays 3 and/or 4), and (3) participate in a meeting after the exam if one is needed to determine revisions.
 - The advisor sends the members' names and contact information to the PhD Program Coordinator.
 

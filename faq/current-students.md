@@ -82,7 +82,7 @@ It is offered when the incoming cohort is large enough to sustain it. It will be
 
 ## Comprehensive exam
 
-The governing document is the [Comprehensive Exam Policy](../policies/comprehensive-exam/). Its "Who Does What" section and the checklist at the end answer most procedural questions. For the steps in order, including how to build your reading lists, see the [comprehensive exam guide](../guides/comprehensive-exam.md). Highlights:
+The governing document is the [Comprehensive Exam Policy adopted July 2025](../policies/comprehensive-exam/2025-07-adopted.md). The checklist at the end covers the main steps. For the steps in order, including how to build your reading lists, see the [comprehensive exam guide](../guides/comprehensive-exam.md). Highlights:
 
 **Which version of the policy applies to my exam?**
 For exams before fall 2027, the default is the current format (four essays over 10 days). You can choose the new three-essay format if you and your advisor agree. The new format is required for exams taken in fall 2027 or later. See the note at the top of the [comprehensive exam guide](../guides/comprehensive-exam.md).
@@ -118,7 +118,12 @@ The governing document is the [Proposal Defense Policy](../policies/proposal-def
 Within two full semesters (summers don't count). Your committee can't make its final form until after the defense, so use the gap to firm up membership.
 
 **Can a UT faculty member outside CRP serve on my dissertation committee?**
-Yes, and you need at least one such member. If they are UT faculty but not a CRP-GSC member, first confirm they're willing, then you or they email the CRP-GSC chair (cc your advisor and the coordinator) asking to be added to the CRP GSC for the purpose of serving; the GSC votes at its next meeting. External members from outside UT need a terminal degree; you'll submit their CV and a "no-expense" letter to the Office of Graduate and Postdoctoral Studies when you form the official committee.
+Yes. You need at least one member from outside the CRP-GSC, who can be from UT or from another institution. What matters is whether the person is on the CRP-GSC, not which department they're in:
+
+- **Not on the CRP-GSC: outside member.** This includes UT faculty in other departments, even if they're on their own program's GSC.
+- **On the CRP-GSC: inside member.** This is true even if their home department is elsewhere at UT.
+
+If you aren't sure whether someone is on the CRP-GSC, ask the PhD Program Coordinator. For members from outside UT, you need approval from your advisor, the PhD Program Coordinator, and the CRP Program Director. The Office of Graduate and Postdoctoral Studies may ask for their CV.
 
 **Who signs my candidacy application?**
 The Graduate Advisor signs in the Office of Graduate and Postdoctoral Studies' online system, after checking with the PhD Program Coordinator that your requirements are met. You'll be asked to enter a short (under 60 lines) description of your dissertation; have your advisor approve it first, and draft it offline because the form times out.

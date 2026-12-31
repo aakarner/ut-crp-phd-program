@@ -10,11 +10,11 @@ Graduate Program in Community and Regional Planning
 School of Architecture  
 The University of Texas at Austin
 
-> **Guidance, not policy.** These guides walk students and advisors through the practical steps of each milestone, in order, with the forms and deadlines involved. They summarize the governing policies and the requirements of the Office of Graduate and Postdoctoral Studies (OGPS, formerly the Graduate School); where a guide and a policy differ, the policy governs. OGPS deadlines and forms change, so confirm dates on the OGPS pages linked in each guide. The PhD Program Coordinator updates these guides without a GSC vote. Last updated October 2026.
+> **Guidance, not policy.** These guides walk students and advisors through the practical steps of each milestone, in order, with the forms and deadlines involved. They summarize the governing policies and the requirements of the Office of Graduate and Postdoctoral Studies (OGPS, formerly the Graduate School); where a guide and a policy differ, the policy governs. OGPS deadlines and forms change, so confirm dates on the OGPS pages linked in each guide. The PhD Program Coordinator updates these guides without a GSC vote. Last updated December 2026.
 
 | Milestone | Guide | Governing policy |
 |---|---|---|
-| Comprehensive exam and reading lists | [Comprehensive exam guide](comprehensive-exam.md) | [Comprehensive Exam Policy](../policies/comprehensive-exam/2025-07-adopted.md) (adopted July 2025; [revision under review](../policies/comprehensive-exam/)) |
+| Comprehensive exam and reading lists | [Comprehensive exam guide](comprehensive-exam.md) | [Comprehensive Exam Policy](../policies/comprehensive-exam/2025-07-adopted.md) (adopted July 2025; three-essay format required fall 2027; [revision under review](../policies/comprehensive-exam/)) |
 | Dissertation proposal defense and candidacy | [Proposal defense guide](proposal-defense.md) | [Proposal Defense Policy](../policies/proposal-defense/); [Three-Article Dissertation Policy](../policies/three-article-dissertation/) |
 | Dissertation defense and graduation | [Dissertation defense guide](dissertation-defense.md) | [Dissertation Defense Policy](../policies/dissertation-defense/) |
 

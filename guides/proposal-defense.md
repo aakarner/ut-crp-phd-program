@@ -10,7 +10,7 @@ Graduate Program in Community and Regional Planning
 School of Architecture  
 The University of Texas at Austin
 
-*For students and advisors. Guidance, not policy: the [Proposal Defense Policy](../policies/proposal-defense/) governs. Last updated October 2026.*
+*For students and advisors. Guidance, not policy: the [Proposal Defense Policy](../policies/proposal-defense/) governs. Last updated December 2026.*
 
 **Contents:** [Before you start](#before-you-start) · [Step-by-step](#step-by-step) · [The defense itself](#the-defense-itself) · [After the defense: committee and candidacy](#after-the-defense-committee-and-candidacy) · [Timeline at a glance](#timeline-at-a-glance)
 
@@ -91,7 +91,7 @@ For minor revisions, send the revised proposal to your advisor. For major revisi
 Formally choose your committee supervisor (advisor) and at least three more members, up to six. Requirements, from the policy and OGPS:
 
 - Your supervisor and at least two other members must be CRP-GSC members. With co-supervisors, at least one must be a CRP-GSC member.
-- At least one member must come from outside the CRP-GSC. The policy specifies a UT faculty member who is not on the CRP-GSC. A UT faculty member can also join the CRP-GSC for the purpose of serving on your committee; see the [FAQ](../faq/current-students.md#committee-proposal-and-candidacy).
+- At least one member must come from outside the CRP-GSC. That person can be from UT or from another institution. UT faculty in other departments count as outside members unless they're on the CRP-GSC; see the [FAQ](../faq/current-students.md#committee-proposal-and-candidacy).
 - One or two members may be from outside UT. They need approval from your advisor, the PhD Program Coordinator, and the CRP Program Director. OGPS may ask for a CV when it reviews your candidacy application.
 
 Get the committee right before you apply; changes after candidacy need special approval from OGPS. See OGPS's [Advancing to Doctoral Candidacy](https://graduate.utexas.edu/navigating/phd/candidacy) page.

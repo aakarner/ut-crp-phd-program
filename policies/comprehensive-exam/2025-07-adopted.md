@@ -10,6 +10,8 @@ Graduate Program in Community and Regional Planning
 School of Architecture  
 The University of Texas at Austin
 
+> **This is the policy currently in effect, but the exam format is changing.** A three-essay format will be required for exams taken in fall 2027 or later, and students can opt in before then if they and their advisor agree. See the [comprehensive exam guide](../../guides/comprehensive-exam.md).
+
 *Source: "Comprehensive Exam Policy _Revised Jul 2025.pdf" (PhD Handbook 2025 appendix). Faithful transcription; text is unchanged from the PDF except for Markdown formatting and the program name, which is given in its current form ("Graduate Program in Community and Regional Planning").*
 
 ## 1. Purpose and Expectations

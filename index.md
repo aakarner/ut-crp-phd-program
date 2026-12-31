@@ -15,7 +15,7 @@ Policies are added here as the GSC works through them. Adopted policies appear a
 
 | Policy | Status | Last change |
 |---|---|---|
-| [Comprehensive Exam Policy](policies/comprehensive-exam/) | Draft under GSC review (adopted version: July 2025) | September 2026 |
+| [Comprehensive Exam Policy](policies/comprehensive-exam/) | [July 2025 policy](policies/comprehensive-exam/2025-07-adopted.md) in effect; revision under GSC review (three-essay format required fall 2027) | December 2026 |
 | [Proposal Defense Policy](policies/proposal-defense/) | Adopted (text as in the 2025 PhD Handbook) | Transcribed September 2026 |
 | [Dissertation Defense Policy](policies/dissertation-defense/) | Adopted April 2025 | Transcribed September 2026 |
 | [Three-Article Dissertation Policy](policies/three-article-dissertation/) | Adopted May 14, 2024 | Transcribed September 2026 |
@@ -36,6 +36,6 @@ The Milestone Agreement and Program of Work are per-student working documents an
 
 ## How policies change
 
-Proposed revisions are drafted by the PhD Program Coordinator, reviewed by current and past program coordinators, circulated to the full CRP-GSC at least one week before a meeting, and adopted by GSC vote. Each policy page keeps the adopted text and any draft side by side, with a summary of what changed.
+Proposed revisions are drafted by the PhD Program Coordinator, reviewed by current and past program coordinators, circulated to the full CRP-GSC at least one week before a meeting, and adopted by GSC vote. Each policy page keeps the adopted text and any draft side by side, with a summary of what changed. The [site changelog](changelog.md) lists notable changes across all pages.
 
 Questions: contact the PhD Program Coordinator, [Alex Karner](https://soa.utexas.edu/faculty/alex-karner).

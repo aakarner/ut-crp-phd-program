@@ -53,7 +53,7 @@ Each area offers a choice of questions. You answer one question per area, for fo
 Work with your advisor to form a committee of **at least four members**:
 
 - **Chair:** your advisor. The chair must be a CRP-GSC member and should be the person you expect to chair your dissertation committee.
-- **At least one external member** from a program or department outside the CRP-GSC. Additional external members may come from outside UT.
+- **At least one external member** from outside the CRP-GSC. External members can be from UT or from another institution.
 - Other CRP-GSC members to round out the committee.
 
 You and your advisor must get each member's agreement to (1) write questions, (2) grade essays (external members grade Essays 3 and 4), and (3) take part in a meeting after the exam if one is needed to settle revisions. Tell members your intended exam date when you ask them, so they can confirm they'll be available to grade.
