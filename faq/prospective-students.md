@@ -10,7 +10,7 @@ Graduate Program in Community and Regional Planning
 School of Architecture  
 The University of Texas at Austin
 
-> **Guidance, not policy.** This page answers the questions PhD applicants ask most often. Admissions requirements are set by the Office of Graduate and Postdoctoral Studies (formerly the Graduate School) and the School of Architecture; where this page and the [official PhD admissions page](https://soa.utexas.edu/graduate-admissions/planning-phd) differ, the admissions page governs. Answers apply to the **fall 2027** admissions cycle. Last updated December 2026.
+> **Guidance, not policy.** This page answers the questions PhD applicants ask most often. Admissions requirements are set by the Office of Graduate and Postdoctoral Studies (formerly the Graduate School) and the School of Architecture; where this page and the [official PhD admissions page](https://soa.utexas.edu/graduate-admissions/planning-phd) differ, the admissions page governs. Answers apply to the **fall 2027** admissions cycle. Last updated January 2027.
 
 **Contents:** [Applying](#applying) · [Test scores](#test-scores) · [Eligibility and background](#eligibility-and-background) · [Faculty and fit](#faculty-and-fit) · [Funding](#funding) · [The program](#the-program) · [Getting more help](#getting-more-help)
 
@@ -31,14 +31,14 @@ Yes. Upload a transcript showing completed and in-progress coursework. It must b
 Yes. Each program requires its own application and fee, and each reviews its applications independently.
 
 **Are application fee waivers available?**
-Fee waivers are governed by the Office of Graduate and Postdoctoral Studies and are not available to international applicants. Domestic applicants should check the [application instructions](https://graduate.utexas.edu/admissions/apply) for eligibility.
+Fee waivers are governed by the Office of Graduate and Postdoctoral Studies and are not available to international applicants. The program doesn't sponsor or reimburse application fees. Domestic applicants should check the [application instructions](https://graduate.utexas.edu/admissions/apply) for eligibility.
 
 ---
 
 ## Test scores
 
 **Is the GRE required?**
-**Yes.** The GRE is required for all CRP PhD applicants this cycle. The School of Architecture's admissions FAQ notes that most of its programs have waived the GRE; the PhD has not. There are no waivers, including for applicants with a master's degree, research experience, or publications. There is no minimum score.
+**Yes.** The GRE is required for all CRP PhD applicants this cycle. The School of Architecture's admissions FAQ notes that most of its programs have waived the GRE; the PhD has not. There are no waivers, including for applicants with a master's degree, quantitative coursework, teaching or research experience, or publications. There is no minimum score.
 
 **How recent must my GRE scores be, and how do I send them?**
 Scores must come from a test taken within five years of the application deadline. They must be official, sent by ETS directly to UT Austin (**institution code 6882**). Unofficial or self-reported scores can't stand in for the official report. You can confirm that your scores arrived through MyStatus.
@@ -47,7 +47,7 @@ Scores must come from a test taken within five years of the application deadline
 Possibly not. Scores typically reach the university four to six weeks after the test date, and processing takes additional time. Test as early as you can, and name UT Austin as a score recipient when you test rather than sending scores afterward. Submit the rest of your application by January 3. We'll do our best to accommodate official scores that are still in process at the deadline, but we can't guarantee review if they arrive after the Graduate Studies Committee begins reading applications.
 
 **Do I need an English proficiency test?**
-Most international applicants do. The test is waived only for applicants from a qualifying country or who hold a **bachelor's** degree from a U.S. institution or an institution in a qualifying country; a U.S. master's degree does not waive it. Current minimums are TOEFL iBT 79, IELTS Academic 6.5 overall, or Duolingo English Test 115. Scores must be sent directly by the testing agency and must be valid (within two years of the test date) when you apply. Details and the list of qualifying countries are on the [international applicants page](https://graduate.utexas.edu/admissions/apply/international).
+Most international applicants do. The test is waived only for applicants from a qualifying country or who hold a **bachelor's** degree from a U.S. institution or an institution in a qualifying country; a U.S. master's degree or teaching appointment does not waive it. Current minimums are TOEFL iBT 79, IELTS Academic 6.5 overall, or Duolingo English Test 115. Scores must be sent directly by the testing agency and must be valid (within two years of the test date) when you apply. Details and the list of qualifying countries are on the [international applicants page](https://graduate.utexas.edu/admissions/apply/international).
 
 **My English score is below the minimum and I'm retaking the test. Can I apply now?**
 Yes. Submit with your current score and have the new score sent as soon as it's released; the university uses your highest valid score on file. The same timing caveat as above applies to scores that arrive after the deadline.
